@@ -1,0 +1,5 @@
+# Baseline Deep RL stack (Humanoid + MuJoCo + SB3)
+gymnasium[mujoco]>=1.0.0
+stable-baselines3>=2.3.0
+tensorboard>=2.14.0
+numpy>=1.24.0

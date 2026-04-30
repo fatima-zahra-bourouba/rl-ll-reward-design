@@ -1,0 +1,13 @@
+{
+  "algorithm": "ppo",
+  "eval_episodes": 20,
+  "learning_rate": 0.0003,
+  "manual_phased_reward": true,
+  "max_episode_steps": 1000,
+  "n_envs": 2,
+  "notes": "",
+  "seed": 0,
+  "tensorboard_log": "E:\\SOAI\\llm_rl_framework\\results\\tensorboard",
+  "total_timesteps": 10000000,
+  "vec": "subproc"
+}

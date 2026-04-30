@@ -1,0 +1,13 @@
+{
+  "algorithm": "ppo",
+  "eval_episodes": 2,
+  "learning_rate": 0.0003,
+  "manual_phased_reward": true,
+  "max_episode_steps": 1000,
+  "n_envs": 1,
+  "notes": "",
+  "seed": 1,
+  "tensorboard_log": null,
+  "total_timesteps": 4096,
+  "vec": "dummy"
+}

@@ -1,0 +1,8 @@
+{
+  "eval_mean_return": 497.7945645084998,
+  "eval_n_episodes": 2,
+  "eval_std_return": 60.44549339089062,
+  "eval_success_rate": 0.0,
+  "finished_at_utc": "2026-04-05T22:36:22.603635+00:00",
+  "training_wall_time_sec": 33.565892200000235
+}
